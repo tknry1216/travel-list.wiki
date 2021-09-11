@@ -1,4 +1,4 @@
-#　Nuxt × Firebase 
+# Nuxt × Firebase 
 ## 目的
 * Nuxt と Firebase の基礎的な技術の習得
 
