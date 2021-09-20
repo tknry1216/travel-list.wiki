@@ -14,6 +14,8 @@
 * * VueX
 * Typescript
 
+### バックエンド
+
 * Firebase
 * * Realtime Database
 * * Firebase Authentication
