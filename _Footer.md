@@ -10,6 +10,9 @@
 ### フロント
 * Nuxt.js
 * * Server side rendering
+* * Composition API
+* * VueX
+* Typescript
 
 * Firebase
 * * Realtime Database
