@@ -25,6 +25,6 @@
 
 ## スケジュール
 * １ヶ月くらい？（10月頭まで）
-* Nuxt を定着させる
+* Nuxt / VueX / CompositionAPI / Typescript に慣れる
 
 
